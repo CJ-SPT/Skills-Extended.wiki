@@ -26,6 +26,8 @@ You can access it going to https://127.0.0.1:6969/skills-extended/ while the ser
 
 ### NATO Weapon Proficiency
 
+![NatoWeapons](https://i.ibb.co/m5NL1jM2/image.png)
+
 This skill applies to all weapons that would be considered NATO weapons. It is leveled by landing shots with NATO weapons.
 
 - Increases weapon ergonomics by 0.6% per level
@@ -33,12 +35,17 @@ This skill applies to all weapons that would be considered NATO weapons. It is l
 
 ### Eastern Weapon Proficiency
 
+![EasternWeapons](https://i.ibb.co/JjLVxrWV/image.png)
+
 This skill applies to all weapons that would be considered Eastern(Russian) weapons. It is leveled by landing shots with Eastern weapons. As these weapons often hit way harder, the buff on this skill is lower than its NATO counterpart.
 
 - Increases weapon ergonomics by 0.4% per level
 - Reduces recoil by 0.3% per level
 
 ### Lock Picking
+
+![LockPicking](https://i.ibb.co/PZLsC9cp/image.png)
+![Craft](https://i.ibb.co/ycjKBLs0/image.png)
 
 This skill allows for lock picking doors found throughout the game world without needing the key. It is a context menu action when you look at a door if you have lock picks in your inventory. In order to get lock picks you must craft them at the work bench, the craft is unlocked at level 1. It is leveled by inspecting and picking locks, even failures give experience. Careful, you might break a lock if you're not careful rendering it unusable for the remainder of the raid!
 
