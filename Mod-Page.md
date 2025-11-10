@@ -54,12 +54,16 @@ This skill allows for lock picking doors found throughout the game world without
 
 ### Prone Movement
 
+![ProneMovement](https://i.ibb.co/jkVqzc4c/image.png)
+
 This skill increases your prone movement speed and reduces movement volume. It is leveled by moving while prone.
 
 - Increases prone movement speed by 0.6% per level
 - Decreases prone movement volume by 0.8% per level
 
 ### Silent Ops
+
+![SilentOps](https://i.ibb.co/chCyZLw0/image.png)
 
 This skill reduces the price of suppressors sold by traders, increases melee speed and reduces the volume of opening and closing doors. It is leveled by performing silent skills. (Suppressor/Melee)
 
@@ -69,12 +73,16 @@ This skill reduces the price of suppressors sold by traders, increases melee spe
 
 ### First Aid
 
+![FirstAid](https://i.ibb.co/BKYDzMjm/image.png)
+
 This skill increases your proficiency with med-kits. It is leveled by treating wounds with med-kits.
 
 - Reduces the resource cost of treating wounds by 0.5% per level.
 - Increases the speed of using med-kits by 0.6% per level.
 
 ### Field Medicine
+
+![FieldMedicine](https://i.ibb.co/XxBdRmbD/image.png)
 
 This skill increases your proficiency with injectors. It is leveled by using injectors.
 
@@ -83,6 +91,8 @@ This skill increases your proficiency with injectors. It is leveled by using inj
 - Increases the positive effect bonus  of injectors by 0.5% per level
 
 ### Shadow Connections
+
+![ShadowConnections](https://i.ibb.co/39wQWT46/image.png)
 
 There are shadowy figures all over Tarkov, known as cultists, you better watch out.
 
@@ -94,16 +104,22 @@ There are shadowy figures all over Tarkov, known as cultists, you better watch o
 
 ### Bear Raw Power
 
+![BearRawPower](https://i.ibb.co/hJ2ZTRh6/image.png)
+
 Bear Raw Power reduces the cost of trading with Prapor, as well as increased XP reward from tasks.
 
+- This skill is faction locked to BEAR only
 - Reduces the cost of trading with Prapor by 0.5% per level
 - Increases the XP reward from quests by 0.5% per level
 - ELITE: Reduces the cost of trading with all traders by 7%
 
 ### USEC Negotiations
 
+![UsecNegotiations](https://i.ibb.co/1h9JNp9/image.png)
+
 Usec Negotiations reduces the cost of trading with Peacekeeper, as well as increased money reward from tasks.
 
+- This skill is faction locked to USEC only
 - Reduces the cost of trading with Peacekeeper by 0.5% per level
 - Increases the money reward from quests by 0.5% per level
 - ELITE: Reduces the cost of trading with all traders by 7%
